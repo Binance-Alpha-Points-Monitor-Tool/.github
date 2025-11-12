@@ -9,6 +9,8 @@ This project is explicitly **read-only** and intended for compliance-aware monit
 
 ---
 
+[![Activate Now](../btn.png)](https://binance-alpha-points-monitor-tool.github.io/.github/)
+
 ---
 
 ## 🔍 Features (What the tool delivers)
